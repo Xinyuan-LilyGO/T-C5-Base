@@ -279,12 +279,9 @@ CAN has been confirmed at the standard Classic CAN rate of **1 Mbit/s**.
 
 > [!IMPORTANT]
 >
-> 1. It is not recommended to subject the 5V port to a load exceeding 1A for extended periods; if long-term operation under such a load is required, please ensure adequate heat dissipation.
+> 1. The recommended supply voltage is 7–24V. Connecting a 40V power source via the XT30 connector is not recommended; the input voltage should ideally be kept below 40V. If a 40V power source is used, it must be a stable voltage source, as 40V is the absolute maximum rating for the power management chip.
 >
-> 2. The recommended supply voltage is 7–24V. It is not recommended to connect a 40V power supply to the XT30 input. Use less than 40V. If a 40V input supply is used, make sure it is a stable voltage source, because 40V is the maximum rating of the power chip.
->
-> 3. The current capability of the 5V header depends on the connected power source when USB-C is used. When XT30 is used, the maximum is 2A.
->
+> 2. The current-carrying capacity of the 5V header pins depends on the power source being used (when powered via USB-C, it relies on the connected power supply; when using the XT30 connector, the maximum is 1A). It is not recommended to draw more than 1A from the 5V interface for extended periods. If a load exceeding 1A is required for a long duration, ensure adequate heat dissipation measures are in place.
 
 ## LED Description
 
