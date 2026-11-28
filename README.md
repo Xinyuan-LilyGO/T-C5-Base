@@ -270,17 +270,18 @@ CAN has been confirmed at the standard Classic CAN rate of **1 Mbit/s**.
 
 ## Electrical Parameters
 
-| Feature                               | Details |
-| ------------------------------------- | ------- |
-| USB-C input voltage                   | 5V      |
-| XT30 DC input range                   | 7-40V   |
-| 3.3V header output current capability | 500mA   |
+| Feature                                 | Details |
+| --------------------------------------- | ------- |
+| USB-C input voltage                     | 5V      |
+| XT30 DC input range                     | 7-40V   |
+| 3.3V header output current capability   | 500mA   |
+| 5V Pin Header Current Output Capability | 1000mA  |
 
 > [!IMPORTANT]
 >
-> 1. It is not recommended to draw 2A from the 5V interface for a long time. If long-term high load is required, provide proper heat dissipation.
+> 1. It is not recommended to subject the 5V port to a load exceeding 1A for extended periods; if long-term operation under such a load is required, please ensure adequate heat dissipation.
 >
-> 2. It is not recommended to connect a 40V power supply to the XT30 input. Use less than 40V. If a 40V input supply is used, make sure it is a stable voltage source, because 40V is the maximum rating of the power chip.
+> 2. The recommended supply voltage is 7–24V. It is not recommended to connect a 40V power supply to the XT30 input. Use less than 40V. If a 40V input supply is used, make sure it is a stable voltage source, because 40V is the maximum rating of the power chip.
 >
 > 3. The current capability of the 5V header depends on the connected power source when USB-C is used. When XT30 is used, the maximum is 2A.
 >
